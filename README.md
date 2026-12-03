@@ -14,4 +14,4 @@ HistoryAR is an Android mobile application developed as a bachelor's thesis proj
 Bachelor's Thesis Project
 
 ## Developer
-Daurenai Ulipkan
+Ulypkhan Dauryenai

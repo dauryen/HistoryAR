@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">ProjectsAR</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Басты</string>
+    <string name="nav_topics">Үйрену</string>
+    <string name="nav_models">3D</string>
+    <string name="nav_quiz">Тест</string>
+    <string name="nav_about">Ақпарат</string>
+
+    <!-- Home -->
+    <string name="home_title">Қазақстан тарихы</string>
+    <string name="home_subtitle">Тарих • 3D • Тест</string>
+
+    <!-- Topics -->
+    <string name="topics_title">Тақырыптар</string>
+    <string name="topics_open">Тақырыпты ашу</string>
+
+    <!-- Topic Detail -->
+    <string name="topic_detail_title">Тақырып</string>
+    <string name="topic_read_more">Толығырақ</string>
+
+    <!-- Models -->
+    <string name="models_title">3D модельдер</string>
+    <string name="model_open_ar">AR режимінде көру</string>
+
+    <!-- Model Detail -->
+    <string name="model_detail_title">3D модель</string>
+    <string name="model_ar_not_found">GLB RAW URL қойылмаған!</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Тесттер</string>
+    <string name="quiz_start">Бастау</string>
+    <string name="quiz_next">Келесі</string>
+    <string name="quiz_finish">Аяқтау</string>
+
+    <!-- About -->
+    <string name="about_title">Қосымша туралы</string>
+    <string name="about_text">
+        Бұл қосымша Қазақстан тарихын 3D модельдер және тесттер арқылы үйренуге арналған.
+    </string>
+
+    <!-- Common -->
+    <string name="btn_back">Артқа</string>
+    <string name="btn_close">Жабу</string>
+
+</resources>

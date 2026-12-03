@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#0B0B0B"
+                android:centerColor="#0D0D0D"
+                android:endColor="#0A0A0A"
+                android:angle="270"/>
+        </shape>
+    </item>
+
+    <!-- soft glow -->
+    <item android:top="0dp" android:left="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#2200FFAA"
+                android:endColor="#00000000"
+                android:angle="45"/>
+        </shape>
+    </item>
+
+    <item android:bottom="0dp" android:right="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#22E53935"
+                android:endColor="#00000000"
+                android:angle="225"/>
+        </shape>
+    </item>
+</layer-list>

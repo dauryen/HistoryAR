@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature
+        android:name="android.hardware.camera.ar"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ProjectsAR2"
+        tools:targetApi="31">
+
+        <meta-data
+            android:name="com.google.ar.core"
+            android:value="optional" />
+
+        <!-- ✅ ТЕК ОСЫ LAUNCHER -->
+        <activity
+            android:name=".ui.profile.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Projectsar2.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ✅ MainActivity LAUNCHER ЕМЕС -->
+        <activity
+            android:name=".controller.MainActivity"
+            android:exported="true" />
+
+        <activity android:name=".controller.TopicsActivity" android:exported="false" />
+        <activity android:name=".controller.ModelsActivity" android:exported="false" />
+        <activity android:name=".controller.QuizActivity" android:exported="false" />
+
+        <activity android:name=".ui.topics.TopicDetailActivity" android:exported="false" />
+        <activity android:name=".ui.models.ModelDetailActivity" android:exported="false" />
+        <activity android:name=".ui.models.ArModelActivity" android:exported="false" />
+        <activity android:name=".ui.quiz.QuizPlayActivity" android:exported="false" />
+        <activity android:name=".ui.quiz.QuizResultActivity" android:exported="false" />
+        <activity android:name=".ui.quiz.QuizLevelsActivity" android:exported="false" />
+        <activity android:name=".ui.topics.TopicQuizActivity" android:exported="false" />
+        <activity android:name=".ui.topics.TopicQuizResultActivity" android:exported="false" />
+
+        <activity
+            android:name=".controller.NicknameActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

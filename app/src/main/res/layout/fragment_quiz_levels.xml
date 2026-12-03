@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/levelsRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0B0B0B">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <ImageView
+            android:id="@+id/imgLevelsLogo"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:src="@drawable/quiz"
+            app:tint="#FFFFFF"
+            android:contentDescription="@null" />
+
+        <TextView
+            android:id="@+id/tvLevelsTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="Деңгейлер"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#F2EEEE" />
+    </LinearLayout>
+
+    <!-- Levels list -->
+    <ListView
+        android:id="@+id/listLevels"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="#EEEEEE"
+        android:dividerHeight="1dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:clipToPadding="false"
+        android:overScrollMode="never" />
+
+
+</LinearLayout>

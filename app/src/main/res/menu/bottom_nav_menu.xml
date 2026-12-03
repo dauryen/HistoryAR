@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/home"
+        android:title="Басты" />
+
+    <item
+        android:id="@+id/topicsFragment"
+        android:icon="@drawable/book"
+        android:title="Үйрену" />
+
+    <item
+        android:id="@+id/modelsFragment"
+        android:icon="@drawable/cube"
+        android:title="3D" />
+
+    <item
+        android:id="@+id/quizFragment"
+        android:icon="@drawable/quiz"
+        android:title="Тест" />
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_user"
+        android:title="Профиль" />
+</menu>

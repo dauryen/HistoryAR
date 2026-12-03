@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Soft glow (төменнен жарық) -->
+    <item android:left="2dp" android:top="6dp" android:right="2dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp"/>
+            <solid android:color="#2200FFAA"/>
+        </shape>
+    </item>
+
+    <!-- Main glass pill -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp"/>
+
+            <gradient
+                android:angle="0"
+                android:startColor="#22FFFFFF"
+                android:centerColor="#14FFFFFF"
+                android:endColor="#0AFFFFFF"/>
+
+            <stroke
+                android:width="1dp"
+                android:color="#33FFFFFF"/>
+        </shape>
+    </item>
+
+    <!-- Top highlight -->
+    <item android:top="-10dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp"/>
+            <gradient
+                android:type="radial"
+                android:gradientRadius="240dp"
+                android:centerX="0.25"
+                android:centerY="0.0"
+                android:startColor="#28FFFFFF"
+                android:endColor="#00FFFFFF"/>
+        </shape>
+    </item>
+
+</layer-list>

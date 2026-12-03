@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Background -->
+    <color name="bg">#0B0B0B</color>
+
+    <!-- Surfaces -->
+    <color name="surface">#141414</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B5B5B5</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Brand -->
+    <color name="primary">#00FFAA</color>
+    <color name="primary_dark">#00D991</color>
+    <color name="primary_light">#66FFD2</color>
+
+    <!-- Bottom Navigation background -->
+    <color name="nav_bg">#090909</color>
+
+    <!-- Bottom Nav selector colors -->
+    <color name="nav_item">#BFFFFFFF</color>
+    <color name="nav_item_selected">#00FFAA</color>
+
+</resources>

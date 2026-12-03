@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- base soft glass -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <solid android:color="#14FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- top highlight (liquid shine) -->
+    <item android:top="-22dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <gradient
+                android:type="radial"
+                android:gradientRadius="380dp"
+                android:centerX="0.25"
+                android:centerY="0.0"
+                android:startColor="#22FFFFFF"
+                android:endColor="#00FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- bottom shade -->
+    <item android:bottom="-18dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <gradient
+                android:angle="90"
+                android:startColor="#00000000"
+                android:endColor="#22000000" />
+        </shape>
+    </item>
+
+</layer-list>

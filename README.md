@@ -15,3 +15,14 @@ Bachelor's Thesis Project
 
 ## Developer
 Ulypkhan Dauryenai
+
+## Screenshots
+
+### Home Screen
+![HistoryAR Home Screen](screenshots/historyar-home.webp)
+
+### 3D Models and Augmented Reality
+![HistoryAR 3D AR](screenshots/historyar-3d-ar.webp)
+
+### Question Section
+![HistoryAR Question](screenshots/historyar-question.webp)
